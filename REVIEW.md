@@ -2,7 +2,7 @@
 
 This repository is a **concept redesign mockup** of [rainierconstructionllc.com](https://www.rainierconstructionllc.com/) for Rainier Construction, LLC (Gig Harbor, WA). It is not the live site. Use this file to tell intentional choices from real gaps.
 
-- Live preview: https://jaspegve-vs.github.io/rainier-construction-redesign/
+- Preview: open `index.html` in a browser, or use VS Code Live Server (see README)
 - Code: `index.html`, `assets/css/styles.css`, `assets/js/main.js`
 - Critique of the current site: `CRITIQUE.md`
 
@@ -26,10 +26,10 @@ Nothing was invented: no star ratings, review counts, awards, years in business,
 
 ## Intentional choices (not bugs)
 
-- **`<meta name="robots" content="noindex, nofollow">`** is on purpose. This preview lives on github.io and must not compete with or impersonate the real site in search. Lighthouse SEO therefore shows 69 on the preview; with the launch value (`index, follow`, see the comment in `<head>`) it scores **100**.
+- **`<meta name="robots" content="noindex, nofollow">`** is on purpose. A preview copy (local or any test host) must not compete with or impersonate the real site in search. Lighthouse SEO therefore shows 69 on the preview; with the launch value (`index, follow`, see the comment in `<head>`) it scores **100**.
 - **Canonical URL points to rainierconstructionllc.com**, the intended production home.
 - **Yellow "Concept redesign mockup" bar** at the top is for the preview only.
-- **og:image / twitter:image** point to the GitHub Pages copy so link previews work now; switch to the production domain at launch.
+- **og:image / twitter:image** point to a GitHub Pages preview URL; switch to the production domain at launch.
 - **Contact form does not send.** It validates and shows a "preview only" message. It needs a real endpoint (the client's existing survey, Formspree, HubSpot, etc.). This avoids test submissions reaching the business.
 - **Animations are skipped for automated browsers** (`navigator.webdriver`), `prefers-reduced-motion`, and print, so screenshots and crawlers see all content.
 - **No `AggregateRating` or `Review` schema.** Google ignores self-serving reviews in LocalBusiness markup and there is no verified rating source yet.

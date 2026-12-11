@@ -1,6 +1,6 @@
 # Rainier Construction: website redesign mockup
 
-**Live preview:** https://jaspegve-vs.github.io/rainier-construction-redesign/ · **Reviewing this?** Start with [REVIEW.md](REVIEW.md).
+**Reviewing this?** Start with [REVIEW.md](REVIEW.md). To preview, open `index.html` (see below).
 
 A static, dependency-free redesign of [rainierconstructionllc.com](https://www.rainierconstructionllc.com/) for **Rainier Construction, LLC** (Gig Harbor, WA). Built with plain HTML, CSS and JavaScript so it opens in VS Code and runs anywhere.
 
