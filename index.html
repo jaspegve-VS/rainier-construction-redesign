@@ -7,7 +7,9 @@
 <meta name="claude:search" content="A redesign mockup of a general contractor's website for a family-run builder in Gig Harbor, Washington. Visitors browse services, past projects, the build process, client reviews, service areas and FAQs, then request a project estimate. Dark, rugged look with bold condensed type, red accents and full-bleed project photos.">
 <meta name="description" content="Rainier Construction, LLC is a family-run general contractor in Gig Harbor, WA. Kitchen and bath remodels, additions, ADUs, custom homes, decks and commercial tenant improvements across Pierce, Kitsap and Mason counties. Call (253) 858-9907.">
 <link rel="canonical" href="https://www.rainierconstructionllc.com/">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<!-- PREVIEW ONLY: this mockup is hosted on GitHub Pages, so it is set to noindex to avoid competing with the live site.
+     At launch on rainierconstructionllc.com change to: <meta name="robots" content="index, follow, max-image-preview:large"> -->
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0e0e0e">
 <meta name="geo.region" content="US-WA">
 <meta name="geo.placename" content="Gig Harbor">
@@ -17,24 +19,24 @@
 <meta property="og:title" content="Rainier Construction | Gig Harbor General Contractor">
 <meta property="og:description" content="Remodels, additions, ADUs, custom homes, decks and commercial improvements across the Puget Sound. Family-run, licensed and insured.">
 <meta property="og:url" content="https://www.rainierconstructionllc.com/">
-<meta property="og:image" content="https://www.rainierconstructionllc.com/assets/img/og-image.jpg">
+<meta property="og:image" content="https://jaspegve-vs.github.io/rainier-construction-redesign/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rainier Construction | Gig Harbor General Contractor">
 <meta name="twitter:description" content="Remodels, additions, ADUs, custom homes, decks and commercial improvements across the Puget Sound.">
-<meta name="twitter:image" content="https://www.rainierconstructionllc.com/assets/img/og-image.jpg">
+<meta name="twitter:image" content="https://jaspegve-vs.github.io/rainier-construction-redesign/assets/img/og-image.jpg">
 
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="text/plain" title="LLM summary" href="llms.txt">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/img/custom-home.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/anton-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/barlow-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/barlow-condensed-600.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/custom-home.webp" imagesrcset="assets/img/custom-home-480.webp 480w, assets/img/custom-home.webp 800w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="assets/css/styles.css">
 
 <!-- Structured data: GeneralContractor (LocalBusiness), WebSite, FAQPage -->
@@ -53,7 +55,6 @@
       "image": "https://www.rainierconstructionllc.com/assets/img/og-image.jpg",
       "telephone": "+1-253-858-9907",
       "email": "office@rainierconstructionllc.com",
-      "priceRange": "$$-$$$",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "3404 57th Street Court, Suite B",
@@ -62,50 +63,159 @@
         "postalCode": "98335",
         "addressCountry": "US"
       },
-      "openingHoursSpecification": [{
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-        "opens": "07:00",
-        "closes": "17:00"
-      }],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "17:00"
+        }
+      ],
       "identifier": {
         "@type": "PropertyValue",
         "name": "Washington State contractor license",
         "value": "RAINIC*840B8"
       },
-      "founder": {"@id": "https://www.rainierconstructionllc.com/#jeremy"},
-      "employee": [{"@id": "https://www.rainierconstructionllc.com/#jeremy"}],
+      "founder": {
+        "@id": "https://www.rainierconstructionllc.com/#jeremy"
+      },
+      "employee": [
+        {
+          "@id": "https://www.rainierconstructionllc.com/#jeremy"
+        }
+      ],
       "areaServed": [
-        {"@type": "AdministrativeArea", "name": "Pierce County, WA"},
-        {"@type": "AdministrativeArea", "name": "Kitsap County, WA"},
-        {"@type": "AdministrativeArea", "name": "Mason County, WA"},
-        {"@type": "City", "name": "Gig Harbor, WA"},
-        {"@type": "City", "name": "Tacoma, WA"},
-        {"@type": "City", "name": "University Place, WA"},
-        {"@type": "City", "name": "Fircrest, WA"},
-        {"@type": "City", "name": "Ruston, WA"},
-        {"@type": "City", "name": "Fox Island, WA"},
-        {"@type": "City", "name": "Lakebay, WA"},
-        {"@type": "City", "name": "Longbranch, WA"},
-        {"@type": "City", "name": "Purdy, WA"},
-        {"@type": "City", "name": "Vaughn, WA"},
-        {"@type": "City", "name": "Port Orchard, WA"},
-        {"@type": "City", "name": "Bremerton, WA"},
-        {"@type": "City", "name": "Silverdale, WA"},
-        {"@type": "City", "name": "Olalla, WA"},
-        {"@type": "City", "name": "Manchester, WA"},
-        {"@type": "City", "name": "Belfair, WA"},
-        {"@type": "City", "name": "Allyn, WA"}
+        {
+          "@type": "AdministrativeArea",
+          "name": "Pierce County, WA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Kitsap County, WA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Mason County, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Gig Harbor, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Tacoma, WA"
+        },
+        {
+          "@type": "City",
+          "name": "University Place, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Fircrest, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Ruston, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Fox Island, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Lakebay, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Longbranch, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Purdy, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Vaughn, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Port Orchard, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Bremerton, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Silverdale, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Olalla, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Manchester, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Belfair, WA"
+        },
+        {
+          "@type": "City",
+          "name": "Allyn, WA"
+        }
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Construction services",
         "itemListElement": [
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Small projects", "description": "Single-room remodels without structural change, such as bathroom or kitchen remodels, flooring, window updates and repairs like new siding."}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Remodels and additions", "description": "Multiple-room or whole-house remodels, additions to an existing home, and structural changes that alter the function or layout of a room."}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "New construction", "description": "New builds from studios and detached garages to accessory dwelling units (ADUs) and custom homes."}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Decks and outdoor living", "description": "Decks, patio covers, fire pits and built-in barbecues."}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial projects", "description": "Interior and exterior tenant improvements for commercial and industrial buildings."}}
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Small projects",
+              "description": "Single-room remodels without structural change, such as bathroom or kitchen remodels, flooring, window updates and repairs like new siding."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Remodels and additions",
+              "description": "Multiple-room or whole-house remodels, additions to an existing home, and structural changes that alter the function or layout of a room."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "New construction",
+              "description": "New builds from studios and detached garages to accessory dwelling units (ADUs) and custom homes."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Decks and outdoor living",
+              "description": "Decks, patio covers, fire pits and built-in barbecues."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Commercial projects",
+              "description": "Interior and exterior tenant improvements for commercial and industrial buildings."
+            }
+          }
         ]
       },
       "sameAs": [
@@ -120,7 +230,9 @@
       "@id": "https://www.rainierconstructionllc.com/#jeremy",
       "name": "Jeremy Nelson",
       "jobTitle": "Owner, President and General Contractor",
-      "worksFor": {"@id": "https://www.rainierconstructionllc.com/#business"},
+      "worksFor": {
+        "@id": "https://www.rainierconstructionllc.com/#business"
+      },
       "image": "https://www.rainierconstructionllc.com/assets/img/jeremy-nelson.webp"
     },
     {
@@ -128,24 +240,103 @@
       "@id": "https://www.rainierconstructionllc.com/#website",
       "url": "https://www.rainierconstructionllc.com/",
       "name": "Rainier Construction, LLC",
-      "publisher": {"@id": "https://www.rainierconstructionllc.com/#business"},
+      "publisher": {
+        "@id": "https://www.rainierconstructionllc.com/#business"
+      },
       "inLanguage": "en-US"
     },
     {
       "@type": "FAQPage",
       "@id": "https://www.rainierconstructionllc.com/#faq",
       "mainEntity": [
-        {"@type": "Question", "name": "What is a general contractor?", "acceptedAnswer": {"@type": "Answer", "text": "A general contractor (GC) manages and coordinates every part of a construction or renovation project: budgeting, permits, scheduling, managing subcontractors, coordinating material deliveries and quality control from start to finish."}},
-        {"@type": "Question", "name": "Why should I hire a general contractor?", "acceptedAnswer": {"@type": "Answer", "text": "An experienced GC brings trusted subcontractor relationships, professional project management and potential cost savings through trade partnerships. You get reliability, efficiency and a higher-quality finished product."}},
-        {"@type": "Question", "name": "What areas does Rainier Construction serve?", "acceptedAnswer": {"@type": "Answer", "text": "Rainier Construction is based in Gig Harbor, WA and serves Pierce County (Gig Harbor, Tacoma, University Place, Fircrest, Ruston, Fox Island, Lakebay, Longbranch, Purdy, Vaughn), Kitsap County (Port Orchard, Bremerton, Silverdale, Olalla, Manchester) and Mason County (Belfair, Allyn)."}},
-        {"@type": "Question", "name": "How do I get started with a project?", "acceptedAnswer": {"@type": "Answer", "text": "Fill out the project survey on the website. Rainier Construction contacts you within 72 hours to schedule a call or on-site visit with owner Jeremy Nelson, who then provides a preliminary scope of work and estimated budget range."}},
-        {"@type": "Question", "name": "Why do contractor estimates vary?", "acceptedAnswer": {"@type": "Answer", "text": "Estimates vary with project scope, material selections and business structure. Make sure each estimate includes the same details. Licensed, insured contractors with professional staff may cost more than smaller operators but often provide greater accountability and service."}},
-        {"@type": "Question", "name": "Does Rainier Construction self-perform work?", "acceptedAnswer": {"@type": "Answer", "text": "Most work is completed by trusted, licensed subcontractors and long-standing trade partners, including roofers, electricians, plumbers and HVAC specialists. In select cases, such as siding, trim or millwork, Rainier may self-perform work when it allows better pricing or a higher-quality result. Self-performed work is identified during budget finalization."}},
-        {"@type": "Question", "name": "Do I need to pay a deposit, and how are payments handled?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A deposit, typically $2,500 to $5,000 depending on project size, is required before pre-construction begins, and larger projects may require an additional commencement deposit. Deposits are applied to the project balance. Larger projects are billed monthly based on progress with an updated budget summary; smaller projects pay a deposit at the start and the balance on completion."}},
-        {"@type": "Question", "name": "How are change orders or cost overruns handled?", "acceptedAnswer": {"@type": "Answer", "text": "Requested changes or unforeseen costs are discussed in advance, documented and approved through a formal change order process via DocuSign before the work proceeds."}},
-        {"@type": "Question", "name": "Is Rainier Construction licensed and insured?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Rainier Construction holds Washington State contractor license RAINIC*840B8 and carries General Liability, Workers' Compensation and Commercial Auto insurance. Certificates of insurance are available on request."}},
-        {"@type": "Question", "name": "Do you offer financing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Rainier Construction works with private lenders that provide construction or rehabilitation loans when applicable."}},
-        {"@type": "Question", "name": "Is there a warranty?", "acceptedAnswer": {"@type": "Answer", "text": "Rainier Construction provides a 12-month limited workmanship warranty covering installation and craftsmanship. Manufacturer defects are handled with the manufacturer. Extended builder warranty options may also be available."}}
+        {
+          "@type": "Question",
+          "name": "What is a general contractor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A general contractor (GC) manages and coordinates every part of a construction or renovation project: budgeting, permits, scheduling, managing subcontractors, coordinating material deliveries and quality control from start to finish."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should I hire a general contractor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An experienced GC brings trusted subcontractor relationships, professional project management and potential cost savings through trade partnerships. You get reliability, efficiency and a higher-quality finished product."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We're based in Gig Harbor and serve Pierce County (Gig Harbor, Tacoma, University Place, Fircrest, Ruston, Fox Island, Lakebay, Longbranch, Purdy, Vaughn), Kitsap County (Port Orchard, Bremerton, Silverdale, Olalla, Manchester) and Mason County (Belfair, Allyn)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get started?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fill out the project survey. We'll contact you within 72 hours to schedule a call or site visit with Jeremy, who will give you a preliminary scope of work and estimated budget range."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do contractor estimates vary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estimates vary with project scope, material selections and business structure. Make sure each estimate includes the same details. Licensed, insured contractors with professional staff may cost more than smaller operators, but often provide greater accountability and service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Rainier Construction self-perform work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most work is completed by our trusted, licensed subcontractors and long-standing trade partners: roofers, electricians, plumbers, HVAC specialists and other skilled trades. In select cases, like siding, trim or millwork, we may self-perform when it means better pricing or a better result. Any self-performed work is identified during budget finalization."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to pay a deposit? How are payments handled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A deposit ($2,500 to $5,000 depending on size) is required before pre-construction begins, and larger projects may need an additional deposit before construction. Deposits are applied toward your balance. Larger projects are billed monthly on progress with an updated budget summary; smaller projects pay a deposit up front and the balance on completion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are change orders or cost overruns handled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any requested changes or unforeseen costs are discussed in advance, documented and approved through a formal change order process via DocuSign before the work proceeds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are you licensed and insured?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We hold Washington State contractor license RAINIC*840B8 and carry General Liability, Workers' Compensation and Commercial Auto insurance. Certificates of insurance are available at the start of your project on request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer financing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We work with private lenders that provide construction or rehabilitation loans when applicable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a warranty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We provide a 12-month limited workmanship warranty covering installation and craftsmanship. Manufacturer defects are handled directly with the manufacturer. Extended builder warranty options may also be available."
+          }
+        }
       ]
     }
   ]
@@ -156,6 +347,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="top">
+  <p class="preview-bar">Concept redesign mockup for review. Not the official Rainier Construction website.</p>
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Rainier Construction home">
       <img src="assets/img/rainier-logo.webp" alt="Rainier Construction logo" width="480" height="298">
@@ -170,13 +362,13 @@
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
-    <a class="nav-tel" href="tel:+12538589907">(253) 858-9907</a>
+    <a class="nav-tel" href="tel:+12538589907">(253)&nbsp;858&#8209;9907</a>
     <a class="btn btn-red nav-cta" href="#contact">Start your project</a>
-    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
+    <button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
   </div>
   <div class="mnav" id="mnav" hidden>
     <a href="#services">Services</a><a href="#work">Our work</a><a href="#process">Process</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact" class="btn btn-red">Start your project</a>
-    <a href="tel:+12538589907" class="mtel">(253) 858-9907</a>
+    <a href="tel:+12538589907" class="mtel">(253)&nbsp;858&#8209;9907</a>
   </div>
 </header>
 
@@ -185,22 +377,22 @@
 <!-- HERO -->
 <section class="hero" aria-labelledby="h1">
   <div class="hero-bg" data-parallax>
-    <img src="assets/img/custom-home.webp" alt="New construction custom home in Gig Harbor, WA with living space above a two-car garage, built by Rainier Construction" width="800" height="600" fetchpriority="high">
+    <img src="assets/img/custom-home.webp" srcset="assets/img/custom-home-480.webp 480w, assets/img/custom-home.webp 800w" sizes="100vw" alt="New construction custom home in Gig Harbor, WA with living space above a two-car garage, built by Rainier Construction" width="800" height="600" fetchpriority="high">
   </div>
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap hero-in">
-    <p class="kicker reveal">General contractor · Gig Harbor, Washington</p>
     <h1 id="h1" class="hero-title">
+      <span class="kicker h1-kicker">General contractor in Gig Harbor, WA<span class="sr"> | </span></span>
       <span class="line"><span>Built right.</span></span>
       <span class="line"><span>Built <em>to last.</em></span></span>
     </h1>
-    <p class="hero-sub reveal">Remodels, additions, ADUs, custom homes, decks and commercial improvements across Pierce, Kitsap and Mason counties. One family-run team that handles it from feasibility and permits to the final walkthrough.</p>
-    <div class="hero-cta reveal">
+    <p class="hero-sub">Remodels, additions, ADUs, custom homes, decks and commercial improvements across Pierce, Kitsap and Mason counties. One family-run team that handles it from feasibility and permits to the final walkthrough.</p>
+    <div class="hero-cta">
       <a class="btn btn-red btn-lg" href="#contact">Get your project estimate</a>
-      <a class="btn btn-ghost btn-lg" href="tel:+12538589907">Call (253) 858-9907</a>
+      <a class="btn btn-ghost btn-lg" href="tel:+12538589907">Call&nbsp;(253)&nbsp;858&#8209;9907</a>
     </div>
   </div>
-  <ul class="hero-stats wrap" aria-label="Rainier Construction at a glance">
+  <ul class="hero-stats wrap">
     <li><b data-count="25" data-suffix="+">25+</b><span>Years of experience</span></li>
     <li><b data-count="3">3</b><span>Counties served</span></li>
     <li><b data-count="72" data-suffix="h">72h</b><span>Response to new surveys</span></li>
@@ -242,51 +434,51 @@
       <li class="svc reveal" data-img="assets/img/bathroom.webp">
         <span class="svc-n">01</span>
         <div class="svc-body">
-          <h3>Small projects</h3>
+          <h3 id="small-projects">Small projects</h3>
           <p>Single-room remodels that don't need structural change, like a bathroom or kitchen. Also flooring, window updates and repair work such as new siding.</p>
         </div>
-        <img class="svc-img" src="assets/img/bathroom.webp" alt="Luxury bathroom remodel in Lakebay, WA with star-pattern tile and navy and gold vanities" loading="lazy" width="800" height="600">
+        <img class="svc-img" src="assets/img/bathroom.webp" srcset="assets/img/bathroom-480.webp 480w, assets/img/bathroom.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Luxury bathroom remodel in Lakebay, WA with star-pattern tile and navy and gold vanities" loading="lazy" width="800" height="600">
         <a class="svc-go" href="#contact" aria-label="Start a small project">→</a>
       </li>
       <li class="svc reveal" data-img="assets/img/remodel.webp">
         <span class="svc-n">02</span>
         <div class="svc-body">
-          <h3>Remodels &amp; additions</h3>
+          <h3 id="remodels-additions">Remodels &amp; additions</h3>
           <p>Multiple-room or whole-house remodels, additions to your existing home, and structural changes that alter the function or layout of a room.</p>
         </div>
-        <img class="svc-img" src="assets/img/remodel.webp" alt="Whole home remodel in Gig Harbor, WA with kitchen island and stone fireplace" loading="lazy" width="800" height="600">
+        <img class="svc-img" src="assets/img/remodel.webp" srcset="assets/img/remodel-480.webp 480w, assets/img/remodel.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Whole home remodel in Gig Harbor, WA with kitchen island and stone fireplace" loading="lazy" width="800" height="600">
         <a class="svc-go" href="#contact" aria-label="Start a remodel or addition">→</a>
       </li>
       <li class="svc reveal" data-img="assets/img/workshop.webp">
         <span class="svc-n">03</span>
         <div class="svc-body">
-          <h3>New construction</h3>
+          <h3 id="new-construction">New construction</h3>
           <p>Any new build, from studios and detached garages to accessory dwelling units (ADUs) and full custom homes.</p>
         </div>
-        <img class="svc-img" src="assets/img/workshop.webp" alt="New construction workshop with covered front porch on Fox Island, WA" loading="lazy" width="800" height="600">
+        <img class="svc-img" src="assets/img/workshop.webp" srcset="assets/img/workshop-480.webp 480w, assets/img/workshop.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="New construction workshop with covered front porch on Fox Island, WA" loading="lazy" width="800" height="600">
         <a class="svc-go" href="#contact" aria-label="Start a new construction project">→</a>
       </li>
       <li class="svc reveal" data-img="assets/img/deck.webp">
         <span class="svc-n">04</span>
         <div class="svc-body">
-          <h3>Decks &amp; outdoor living</h3>
+          <h3 id="decks-outdoor-living">Decks &amp; outdoor living</h3>
           <p>Everything for your outdoor living space: decks, patio covers, fire pits and built-in barbecues.</p>
         </div>
-        <img class="svc-img" src="assets/img/deck.webp" alt="Waterfront deck in Lakebay, WA with metal railings and built-in pizza oven" loading="lazy" width="800" height="600">
+        <img class="svc-img" src="assets/img/deck.webp" srcset="assets/img/deck-480.webp 480w, assets/img/deck.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Waterfront deck in Lakebay, WA with metal railings and built-in pizza oven" loading="lazy" width="800" height="600">
         <a class="svc-go" href="#contact" aria-label="Start a deck project">→</a>
       </li>
       <li class="svc reveal" data-img="assets/img/commercial.webp">
         <span class="svc-n">05</span>
         <div class="svc-body">
-          <h3>Commercial projects</h3>
+          <h3 id="commercial-projects">Commercial projects</h3>
           <p>Interior and exterior tenant improvements for commercial and industrial buildings, from profession-specific upgrades to new floor plans.</p>
         </div>
-        <img class="svc-img" src="assets/img/commercial.webp" alt="Commercial tenant improvement for an optometry office in Port Orchard, WA" loading="lazy" width="800" height="600">
+        <img class="svc-img" src="assets/img/commercial.webp" srcset="assets/img/commercial-480.webp 480w, assets/img/commercial.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Commercial tenant improvement for an optometry office in Port Orchard, WA" loading="lazy" width="800" height="600">
         <a class="svc-go" href="#contact" aria-label="Start a commercial project">→</a>
       </li>
     </ol>
   </div>
-  <div class="svc-float" aria-hidden="true"><img alt=""></div>
+  <div class="svc-float" aria-hidden="true"><img src="assets/img/bathroom.webp" alt="" width="800" height="600"></div>
 </section>
 
 <!-- WORK -->
@@ -297,20 +489,20 @@
       <h2 id="work-h" class="sec-title reveal">Real work, real addresses</h2>
     </div>
     <div class="work-nav">
-      <button class="arrow" data-dir="-1" aria-label="Previous project">←</button>
-      <button class="arrow" data-dir="1" aria-label="Next project">→</button>
+      <button type="button" class="arrow" data-dir="-1" aria-label="Previous project">←</button>
+      <button type="button" class="arrow" data-dir="1" aria-label="Next project">→</button>
     </div>
   </div>
-  <div class="rail" tabindex="0" aria-label="Project gallery">
-    <figure class="card"><img src="assets/img/custom-home.webp" alt="New construction custom home in Gig Harbor, WA" loading="lazy" width="800" height="600"><figcaption><b>Custom home</b><span>New construction · Gig Harbor</span></figcaption></figure>
-    <figure class="card"><img src="assets/img/workshop.webp" alt="New construction workshop on Fox Island, WA" loading="lazy" width="800" height="600"><figcaption><b>Workshop</b><span>New construction · Fox Island</span></figcaption></figure>
-    <figure class="card"><img src="assets/img/remodel.webp" alt="Whole home remodel in Gig Harbor, WA" loading="lazy" width="800" height="600"><figcaption><b>Whole home remodel</b><span>Remodel · Gig Harbor</span></figcaption></figure>
-    <figure class="card"><img src="assets/img/exterior.webp" alt="Roof, window, siding and deck repairs in Bremerton, WA" loading="lazy" width="800" height="600"><figcaption><b>Roof, window &amp; siding repairs</b><span>Exterior · Bremerton</span></figcaption></figure>
-    <figure class="card"><img src="assets/img/deck.webp" alt="Outdoor living deck in Lakebay, WA" loading="lazy" width="800" height="600"><figcaption><b>Outdoor living</b><span>Decks · Lakebay</span></figcaption></figure>
-    <figure class="card"><img src="assets/img/kitchen.webp" alt="Kitchen remodel on Fox Island, WA" loading="lazy" width="800" height="600"><figcaption><b>Kitchen remodel</b><span>Small project · Fox Island</span></figcaption></figure>
-    <figure class="card"><img src="assets/img/bathroom.webp" alt="Bathroom remodel in Lakebay, WA" loading="lazy" width="800" height="600"><figcaption><b>Bathroom remodel</b><span>Small project · Lakebay</span></figcaption></figure>
-    <figure class="card"><img src="assets/img/commercial.webp" alt="Commercial remodel in Port Orchard, WA" loading="lazy" width="800" height="600"><figcaption><b>Optometry office</b><span>Commercial · Port Orchard</span></figcaption></figure>
-  </div>
+  <section class="rail" tabindex="0" aria-label="Project gallery, use arrow keys to scroll">
+    <figure class="card"><img src="assets/img/custom-home.webp" srcset="assets/img/custom-home-480.webp 480w, assets/img/custom-home.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="New construction custom home in Gig Harbor, WA" loading="lazy" width="800" height="600"><figcaption><b>Custom home</b><span>New construction · Gig Harbor</span></figcaption></figure>
+    <figure class="card"><img src="assets/img/workshop.webp" srcset="assets/img/workshop-480.webp 480w, assets/img/workshop.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="New construction workshop on Fox Island, WA" loading="lazy" width="800" height="600"><figcaption><b>Workshop</b><span>New construction · Fox Island</span></figcaption></figure>
+    <figure class="card"><img src="assets/img/remodel.webp" srcset="assets/img/remodel-480.webp 480w, assets/img/remodel.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Whole home remodel in Gig Harbor, WA" loading="lazy" width="800" height="600"><figcaption><b>Whole home remodel</b><span>Remodel · Gig Harbor</span></figcaption></figure>
+    <figure class="card"><img src="assets/img/exterior.webp" srcset="assets/img/exterior-480.webp 480w, assets/img/exterior.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Roof, window, siding and deck repairs in Bremerton, WA" loading="lazy" width="800" height="600"><figcaption><b>Roof, window &amp; siding repairs</b><span>Exterior · Bremerton</span></figcaption></figure>
+    <figure class="card"><img src="assets/img/deck.webp" srcset="assets/img/deck-480.webp 480w, assets/img/deck.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Outdoor living deck in Lakebay, WA" loading="lazy" width="800" height="600"><figcaption><b>Outdoor living</b><span>Decks · Lakebay</span></figcaption></figure>
+    <figure class="card"><img src="assets/img/kitchen.webp" srcset="assets/img/kitchen-480.webp 480w, assets/img/kitchen.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Kitchen remodel on Fox Island, WA" loading="lazy" width="800" height="600"><figcaption><b>Kitchen remodel</b><span>Small project · Fox Island</span></figcaption></figure>
+    <figure class="card"><img src="assets/img/bathroom.webp" srcset="assets/img/bathroom-480.webp 480w, assets/img/bathroom.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Bathroom remodel in Lakebay, WA" loading="lazy" width="800" height="600"><figcaption><b>Bathroom remodel</b><span>Small project · Lakebay</span></figcaption></figure>
+    <figure class="card"><img src="assets/img/commercial.webp" srcset="assets/img/commercial-480.webp 480w, assets/img/commercial.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="Commercial remodel in Port Orchard, WA" loading="lazy" width="800" height="600"><figcaption><b>Optometry office</b><span>Commercial · Port Orchard</span></figcaption></figure>
+  </section>
 </section>
 
 <!-- ABOUT -->
@@ -375,7 +567,7 @@
         <footer><b>Molly H.</b><span>Interior kitchen remodel</span></footer>
       </blockquote>
       <blockquote class="q reveal">
-        <p>They have gone above and beyond in accommodating our business needs, assuring that we will still be a functioning clinic during the remodel process.</p>
+        <p>…They have gone above and beyond in accommodating our business needs, assuring that we will still be a functioning clinic during the remodel process…</p>
         <footer><b>Jill C.</b><span>Commercial tenant improvement</span></footer>
       </blockquote>
     </div>
@@ -418,31 +610,31 @@
       <p class="reveal">Still have a question? Email <a href="mailto:office@rainierconstructionllc.com">office@rainierconstructionllc.com</a>. Email is the fastest way to reach us.</p>
     </div>
     <div class="faq-list">
-      <details class="reveal"><summary>What is a general contractor?</summary><p>A general contractor (GC) manages and coordinates every part of a construction or renovation project: budgeting, permits, scheduling, managing subcontractors, coordinating material deliveries and quality control from start to finish.</p></details>
-      <details class="reveal"><summary>Why should I hire a general contractor?</summary><p>An experienced GC brings trusted subcontractor relationships, professional project management and potential cost savings through trade partnerships. You get reliability, efficiency and a higher-quality finished product.</p></details>
-      <details class="reveal"><summary>What areas do you serve?</summary><p>We're based in Gig Harbor and serve Pierce County (Gig Harbor, Tacoma, University Place, Fircrest, Ruston, Fox Island, Lakebay, Longbranch, Purdy, Vaughn), Kitsap County (Port Orchard, Bremerton, Silverdale, Olalla, Manchester) and Mason County (Belfair, Allyn).</p></details>
-      <details class="reveal"><summary>How do I get started?</summary><p>Fill out the project survey. We'll contact you within 72 hours to schedule a call or site visit with Jeremy, who will give you a preliminary scope of work and estimated budget range.</p></details>
-      <details class="reveal"><summary>Why do contractor estimates vary?</summary><p>Estimates vary with project scope, material selections and business structure. Make sure each estimate includes the same details. Licensed, insured contractors with professional staff may cost more than smaller operators, but often provide greater accountability and service.</p></details>
-      <details class="reveal"><summary>Does Rainier Construction self-perform work?</summary><p>Most work is completed by our trusted, licensed subcontractors and long-standing trade partners: roofers, electricians, plumbers, HVAC specialists and other skilled trades. In select cases, like siding, trim or millwork, we may self-perform when it means better pricing or a better result. Any self-performed work is identified during budget finalization.</p></details>
-      <details class="reveal"><summary>Do I need to pay a deposit? How are payments handled?</summary><p>Yes. A deposit ($2,500 to $5,000 depending on size) is required before pre-construction begins, and larger projects may need an additional deposit before construction. Deposits are applied toward your balance. Larger projects are billed monthly on progress with an updated budget summary; smaller projects pay a deposit up front and the balance on completion.</p></details>
-      <details class="reveal"><summary>How are change orders or cost overruns handled?</summary><p>Any requested changes or unforeseen costs are discussed in advance, documented and approved through a formal change order process via DocuSign before the work proceeds.</p></details>
-      <details class="reveal"><summary>Are you licensed and insured?</summary><p>Yes. We hold Washington State contractor license RAINIC*840B8 and carry General Liability, Workers' Compensation and Commercial Auto insurance. Certificates of insurance are available at the start of your project on request.</p></details>
-      <details class="reveal"><summary>Do you offer financing?</summary><p>Yes. We work with private lenders that provide construction or rehabilitation loans when applicable.</p></details>
-      <details class="reveal"><summary>Is there a warranty?</summary><p>We provide a 12-month limited workmanship warranty covering installation and craftsmanship. Manufacturer defects are handled directly with the manufacturer. Extended builder warranty options may also be available.</p></details>
+      <details class="reveal" name="faq"><summary>What is a general contractor?</summary><p>A general contractor (GC) manages and coordinates every part of a construction or renovation project: budgeting, permits, scheduling, managing subcontractors, coordinating material deliveries and quality control from start to finish.</p></details>
+      <details class="reveal" name="faq"><summary>Why should I hire a general contractor?</summary><p>An experienced GC brings trusted subcontractor relationships, professional project management and potential cost savings through trade partnerships. You get reliability, efficiency and a higher-quality finished product.</p></details>
+      <details class="reveal" name="faq"><summary>What areas do you serve?</summary><p>We're based in Gig Harbor and serve Pierce County (Gig Harbor, Tacoma, University Place, Fircrest, Ruston, Fox Island, Lakebay, Longbranch, Purdy, Vaughn), Kitsap County (Port Orchard, Bremerton, Silverdale, Olalla, Manchester) and Mason County (Belfair, Allyn).</p></details>
+      <details class="reveal" name="faq"><summary>How do I get started?</summary><p>Fill out the project survey. We'll contact you within 72 hours to schedule a call or site visit with Jeremy, who will give you a preliminary scope of work and estimated budget range.</p></details>
+      <details class="reveal" name="faq"><summary>Why do contractor estimates vary?</summary><p>Estimates vary with project scope, material selections and business structure. Make sure each estimate includes the same details. Licensed, insured contractors with professional staff may cost more than smaller operators, but often provide greater accountability and service.</p></details>
+      <details class="reveal" name="faq"><summary>Does Rainier Construction self-perform work?</summary><p>Most work is completed by our trusted, licensed subcontractors and long-standing trade partners: roofers, electricians, plumbers, HVAC specialists and other skilled trades. In select cases, like siding, trim or millwork, we may self-perform when it means better pricing or a better result. Any self-performed work is identified during budget finalization.</p></details>
+      <details class="reveal" name="faq"><summary>Do I need to pay a deposit? How are payments handled?</summary><p>Yes. A deposit ($2,500 to $5,000 depending on size) is required before pre-construction begins, and larger projects may need an additional deposit before construction. Deposits are applied toward your balance. Larger projects are billed monthly on progress with an updated budget summary; smaller projects pay a deposit up front and the balance on completion.</p></details>
+      <details class="reveal" name="faq"><summary>How are change orders or cost overruns handled?</summary><p>Any requested changes or unforeseen costs are discussed in advance, documented and approved through a formal change order process via DocuSign before the work proceeds.</p></details>
+      <details class="reveal" name="faq"><summary>Are you licensed and insured?</summary><p>Yes. We hold Washington State contractor license RAINIC*840B8 and carry General Liability, Workers' Compensation and Commercial Auto insurance. Certificates of insurance are available at the start of your project on request.</p></details>
+      <details class="reveal" name="faq"><summary>Do you offer financing?</summary><p>Yes. We work with private lenders that provide construction or rehabilitation loans when applicable.</p></details>
+      <details class="reveal" name="faq"><summary>Is there a warranty?</summary><p>We provide a 12-month limited workmanship warranty covering installation and craftsmanship. Manufacturer defects are handled directly with the manufacturer. Extended builder warranty options may also be available.</p></details>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section class="contact" id="contact" aria-labelledby="ct-h">
-  <div class="contact-bg" aria-hidden="true"><img src="assets/img/exterior.webp" alt="" loading="lazy" width="800" height="600"></div>
+  <div class="contact-bg" aria-hidden="true"><img src="assets/img/exterior.webp" srcset="assets/img/exterior-480.webp 480w, assets/img/exterior.webp 800w" sizes="(max-width: 600px) 90vw, 520px" alt="" loading="lazy" width="800" height="600"></div>
   <div class="wrap contact-in">
     <div class="contact-copy">
       <p class="kicker reveal">Ready to build?</p>
       <h2 id="ct-h" class="sec-title big reveal">Let's talk about your project</h2>
       <p class="reveal">Tell us what you're planning. We respond to every project survey within 72 hours to set up a call or site visit.</p>
       <ul class="ct-list reveal">
-        <li><span>Call</span><a href="tel:+12538589907">(253) 858-9907</a></li>
+        <li><span>Call</span><a href="tel:+12538589907">(253)&nbsp;858&#8209;9907</a></li>
         <li><span>Email</span><a href="mailto:office@rainierconstructionllc.com">office@rainierconstructionllc.com</a></li>
         <li><span>Office</span><address>3404 57th Street Court, Suite B<br>Gig Harbor, WA 98335</address></li>
         <li><span>Hours</span><p>Mon to Fri, 7:00am to 5:00pm</p></li>
@@ -451,11 +643,11 @@
     <form class="survey reveal" id="survey" novalidate>
       <h3>Project survey</h3>
       <div class="row2">
-        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Name<input type="text" name="name" autocomplete="name" required></label>
         <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
       </div>
       <label>Email<input name="email" type="email" autocomplete="email" required></label>
-      <label>Project address or city<input name="city" autocomplete="address-level2" placeholder="e.g. Gig Harbor"></label>
+      <label>Project address or city<input type="text" name="city" autocomplete="address-level2" placeholder="e.g. Gig Harbor"></label>
       <fieldset>
         <legend>Project type</legend>
         <div class="chips">
@@ -482,16 +674,16 @@
       <p>Family-run general contractor in Gig Harbor, WA. Remodels, additions, new construction, decks and commercial improvements.</p>
     </div>
     <nav aria-label="Footer services">
-      <h4>Services</h4>
-      <a href="#services">Small projects</a><a href="#services">Remodels &amp; additions</a><a href="#services">New construction &amp; ADUs</a><a href="#services">Decks &amp; outdoor living</a><a href="#services">Commercial projects</a>
+      <h2 class="fh">Services</h2>
+      <a href="#small-projects">Small projects</a><a href="#remodels-additions">Remodels &amp; additions</a><a href="#new-construction">New construction &amp; ADUs</a><a href="#decks-outdoor-living">Decks &amp; outdoor living</a><a href="#commercial-projects">Commercial projects</a>
     </nav>
     <nav aria-label="Footer company">
-      <h4>Company</h4>
+      <h2 class="fh">Company</h2>
       <a href="#about">About Jeremy</a><a href="#process">Our process</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#areas">Service areas</a>
     </nav>
     <div>
-      <h4>Contact</h4>
-      <p><a href="tel:+12538589907">(253) 858-9907</a><br><a href="mailto:office@rainierconstructionllc.com">office@rainierconstructionllc.com</a><br>3404 57th Street Ct, Suite B<br>Gig Harbor, WA 98335</p>
+      <h2 class="fh">Contact</h2>
+      <p><a href="tel:+12538589907">(253)&nbsp;858&#8209;9907</a><br><a href="mailto:office@rainierconstructionllc.com">office@rainierconstructionllc.com</a><br>3404 57th Street Ct, Suite B<br>Gig Harbor, WA 98335</p>
       <div class="social">
         <a href="https://www.instagram.com/rainier.construction" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
         <a href="https://www.facebook.com/rainierconstruction" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a>

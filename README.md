@@ -1,5 +1,7 @@
 # Rainier Construction: website redesign mockup
 
+**Live preview:** https://jaspegve-vs.github.io/rainier-construction-redesign/ · **Reviewing this?** Start with [REVIEW.md](REVIEW.md).
+
 A static, dependency-free redesign of [rainierconstructionllc.com](https://www.rainierconstructionllc.com/) for **Rainier Construction, LLC** (Gig Harbor, WA). Built with plain HTML, CSS and JavaScript so it opens in VS Code and runs anywhere.
 
 It uses Rainier's real logo, project photos, brand red, services, process, FAQs and client testimonials from the current site. Nothing about licenses, reviews or awards was invented; anything still to verify is marked as a placeholder.
@@ -18,12 +20,14 @@ No Live Server? Double-click `index.html` to open it straight in your browser, o
 index.html            One-page site: hero, services, projects, about, process, reviews, service areas, FAQ, contact
 assets/css/styles.css All styles (brand colors at the top in :root)
 assets/js/main.js     Animations and interactions (no libraries)
-assets/img/           Logo, favicon, OG share image and project photos (WebP)
+assets/img/           Logo, favicon, OG share image and project photos (WebP, 800 px + 480 px)
+assets/fonts/         Self-hosted Anton, Barlow and Barlow Condensed (latin, woff2)
 robots.txt            Allows search engines and AI crawlers (GPTBot, ClaudeBot, PerplexityBot…)
 sitemap.xml           Sitemap for Google/Bing
 llms.txt              Plain-text company summary for AI assistants (LLMO/GEO)
 site.webmanifest      App icon / theme color
 CRITIQUE.md           Review of the current website
+REVIEW.md             Reviewer guide: sources, intentional choices, known limitations, QA results
 ```
 
 ## Design direction
@@ -40,16 +44,18 @@ CRITIQUE.md           Review of the current website
 - A plain-language "who we are" paragraph and fact list near the top so AI answer engines can quote it directly.
 - `llms.txt` and an AI-friendly `robots.txt`.
 - Open Graph and Twitter cards with a 1200×630 share image.
-- Fast: no frameworks, ~70 KB WebP photos, lazy-loaded images, preloaded hero, fonts with `display=swap`.
+- Fast: no frameworks, WebP photos with `srcset`, lazy-loaded images, preloaded hero, self-hosted preloaded fonts with fallback metrics (no layout shift).
 
 ## Before going live (placeholders and to-dos)
+
+- [ ] **Robots meta:** switch `noindex, nofollow` back to `index, follow, max-image-preview:large` and remove the yellow preview bar (both marked in `index.html`).
+- [ ] **Share image:** point `og:image` / `twitter:image` at the production domain.
 
 - [ ] **Photos:** images were captured from the current site at about 800 px wide for this mockup. Swap in the original full-resolution files (1600–2000 px, WebP) for production.
 - [ ] **Contact form:** the project survey is a front-end mockup. Connect it to the real survey (Squarespace form, Formspree, HubSpot, Jobber, etc.).
 - [ ] **Member badges** (KBA, NAHB, Master Builders, Gig Harbor Chamber, Gig Harbor's Finest): confirm exact names and add the logos in the footer.
 - [ ] **Google reviews:** add the Google Business Profile rating and review count only once verified. Don't add `AggregateRating` schema without a real source.
 - [ ] **Hours:** the current site's schema says 8:00–3:00 but its text says 7:00–5:00. This mockup uses 7:00–5:00; confirm with the client and keep Google Business Profile matching.
-- [ ] **Domain paths:** OG image and logo URLs in the schema point to `/assets/img/…` on the live domain; update if hosted elsewhere.
 - [ ] Optional next pages for SEO: one page per service and per key town (e.g. "ADU builder Gig Harbor", "Kitchen remodel Port Orchard").
 
 ## Brand

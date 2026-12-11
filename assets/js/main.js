@@ -30,7 +30,14 @@
       revealObs.unobserve(e.target);
     }
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-  d.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+  const reveals = d.querySelectorAll('.reveal');
+  // Automated browsers (screenshot tools, crawlers, AI reviewers) and print get everything visible at once
+  if (navigator.webdriver || reduce) reveals.forEach(el => el.classList.add('in'));
+  else reveals.forEach(el => revealObs.observe(el));
+  // Anything already scrolled past (e.g. after an anchor jump) is revealed too
+  const catchUp = () => { for (const el of d.querySelectorAll('.reveal:not(.in)')) if (el.getBoundingClientRect().top < innerHeight) { el.classList.add('in'); revealObs.unobserve(el); } };
+  addEventListener('scroll', catchUp, { passive: true });
+  addEventListener('hashchange', catchUp);
 
   // Count-up stats
   const countObs = new IntersectionObserver(entries => {
