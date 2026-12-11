@@ -29,7 +29,7 @@ Nothing was invented: no star ratings, review counts, awards, years in business,
 - **`<meta name="robots" content="noindex, nofollow">`** is on purpose. A preview copy (local or any test host) must not compete with or impersonate the real site in search. Lighthouse SEO therefore shows 69 on the preview; with the launch value (`index, follow`, see the comment in `<head>`) it scores **100**.
 - **Canonical URL points to rainierconstructionllc.com**, the intended production home.
 - **Yellow "Concept redesign mockup" bar** at the top is for the preview only.
-- **og:image / twitter:image** point to a GitHub Pages preview URL; switch to the production domain at launch.
+- **og:image / twitter:image** use absolute URLs on the production domain, so link-preview cards only work once the site is deployed there.
 - **Contact form does not send.** It validates and shows a "preview only" message. It needs a real endpoint (the client's existing survey, Formspree, HubSpot, etc.). This avoids test submissions reaching the business.
 - **Animations are skipped for automated browsers** (`navigator.webdriver`), `prefers-reduced-motion`, and print, so screenshots and crawlers see all content.
 - **No `AggregateRating` or `Review` schema.** Google ignores self-serving reviews in LocalBusiness markup and there is no verified rating source yet.

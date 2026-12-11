@@ -49,7 +49,7 @@ REVIEW.md             Reviewer guide: sources, intentional choices, known limita
 ## Before going live (placeholders and to-dos)
 
 - [ ] **Robots meta:** switch `noindex, nofollow` back to `index, follow, max-image-preview:large` and remove the yellow preview bar (both marked in `index.html`).
-- [ ] **Share image:** point `og:image` / `twitter:image` at the production domain.
+- [ ] **Share image:** upload `assets/img/og-image.jpg` with the site so the `og:image` URL resolves.
 
 - [ ] **Photos:** images were captured from the current site at about 800 px wide for this mockup. Swap in the original full-resolution files (1600–2000 px, WebP) for production.
 - [ ] **Contact form:** the project survey is a front-end mockup. Connect it to the real survey (Squarespace form, Formspree, HubSpot, Jobber, etc.).
