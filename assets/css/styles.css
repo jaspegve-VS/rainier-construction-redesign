@@ -318,3 +318,6 @@ html{scroll-padding-top:110px}
 .hero-stats{margin-top:auto}
 main{overflow-x:clip}
 @media print{.js .reveal{opacity:1!important;transform:none!important}.nav,.ticker,.float-call,.svc-float{display:none}}
+/* tablet: keep a menu button whenever the text links are hidden */
+@media(max-width:1060px){.burger{display:block;margin-left:12px}.nav-cta{margin-left:auto}}
+@media(max-width:720px){.burger{margin-left:auto}}
